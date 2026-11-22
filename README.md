@@ -1,37 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Alchxmy Studio App
 
-## Getting Started
+Started: November 19, 2026 21:03, Los Angeles, CA
 
-First, run the development server:
+Current Intentions:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- North Star: Love on the patterns that this life has given me to navigate this world
+- create a research tool for observing astrological correlations to my lived experiences, energy levels, etc.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Foundational Features:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Generate calendar
+    - Lunar and Solar movements
+    - interactions with my natal chart
+        - transits
+        - completed channels (HD)
+- Log activities, events, moods with celestial movements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Initial Questions and Hypotheses:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# alchxmy-studio-app
+- How do my life experiences align with the movement of the Sun & Moon through the signs?
+- Can I observe an effect depending on the condition of the sign's ruler?
+    - i.e. Moon in Gemini is ruled by Mercury -> what are the conditions of Mercury and how do they correlate to the details of the experience?
+    - how does it differ when the moon is in the sister sign? (in this case Virgo)
+- Can I observe an effect depending on the condition of the chart's ruler?
+    - i.e. Saturn (traditional) or Uranus (modern) through the signs creating a greater background frequency / stage
