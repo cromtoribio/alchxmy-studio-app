@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/christoribio/Documents/Alchxmy%20Workbench/03%20Works/alchxmy-studio-app/alchxmystudio/app/not-found.tsx"],"sourcesContent":["const NotFound = () => {\n  return <h1>Not Found</h1>;\n};\n\nexport default NotFound;\n"],"names":["NotFound"],"mappings":";;;;;;AAAA,MAAMA,WAAW;IACf,qBAAO,8OAAC;kBAAG;;;;;;AACb;uCAEeA"}}]
-}
