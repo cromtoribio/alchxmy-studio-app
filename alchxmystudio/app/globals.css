@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+    --background: #ffffff;
+    --foreground: #1e1e1e;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-mono: var(--font-courier-prime);
+    --font-serif: var(--font-noto-serif);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #1e1e1e;
+        --foreground: #ededed;
+    }
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+}
+
+th {
+    font-family: var(--font-noto-serif);
+}
+
+td {
+    font-family: var(--font-mono);
+}
